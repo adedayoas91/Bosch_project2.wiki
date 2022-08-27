@@ -18,3 +18,4 @@ Steps to achieving task:
 - After successfully cloning the repo, create a new virtual environment
   To create a new virtualenv; run <python3 -m venv ~/.<new name> >
                                     <source ~/.<new name>/bin/activate >
+
