@@ -36,4 +36,7 @@ Steps to achieving task:
 Notably, the green tick indicate the integration build successfully and all codes are running fine. However, a slight change is required in the stater script for the pythonapp.yml to build successfully. This involve upgrading the python version in the script to any other version aside version == 3.5
 <img width="1440" alt="Screenshot 2022-08-26 at 22 48 43" src="https://user-images.githubusercontent.com/47278559/187022274-54fa822c-2040-4698-9709-34d0507fcde1.png">
 
-
+- After creating the webapp.
+> I have had various issues getting it to work, after various complaints, unanswered questions and enormous debugging, I Will be hoping I can get a better response to my problems through the submission review. 
+> here is my current stand.
+  > I have created the webapp as shown above and have managed to start it from the portal as shown below which indicate the app is running. 
