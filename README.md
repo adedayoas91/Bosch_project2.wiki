@@ -23,7 +23,7 @@ Steps to achieving task:
 <img width="1440" alt="Screenshot 2022-08-26 at 22 43 07" src="https://user-images.githubusercontent.com/47278559/187021746-dd21166d-d21d-403b-b1e0-8088928b4a40.png">
 
 - Create a webapp using the command <az webapp up --name <webapp-name> --resource-group <resource-group-name> --runtime "PYTHON:<version>">
-   In my own case, I have used webapp-name == "Briget";
+   In my own case, I have used webapp-name == "flaskbri";
                                resource-group-name == "Azuredevops";
                                version == 3.7
    The result can be seen as shown below
@@ -37,6 +37,14 @@ Notably, the green tick indicate the integration build successfully and all code
 <img width="1440" alt="Screenshot 2022-08-26 at 22 48 43" src="https://user-images.githubusercontent.com/47278559/187022274-54fa822c-2040-4698-9709-34d0507fcde1.png">
 
 - After creating the webapp.
-> I have had various issues getting it to work, after various complaints, unanswered questions and enormous debugging, I Will be hoping I can get a better response to my problems through the submission review. 
+> I have had various issues getting it to work; after various complaints, unanswered questions and enormous debugging, I am hoping I can get a better response to my problems through the submission review. 
 > here is my current stand.
-  > I have created the webapp as shown above and have managed to start it from the portal as shown below which indicate the app is running. 
+  > I have created the webapp as shown above and have managed to start it from the portal below, indicating the app status is running. 
+<img width="1440" alt="Screenshot 2022-08-27 at 10 47 52" src="https://user-images.githubusercontent.com/47278559/187022892-12dc166e-77a7-4df9-94b6-17ae5970a49a.png">
+
+ > That been the case, I ran the URL of the webapp <https://flaskbri.azurewebsites.net>, Its surprisingly never working as shown with the error.
+<img width="1440" alt="Screenshot 2022-08-27 at 10 50 18" src="https://user-images.githubusercontent.com/47278559/187022974-80a35222-c868-4ab1-9941-ebbf988c9f70.png">
+ > I had taken the initiative to diagnose it from the portal and hopefully solve the problems, however, I am not able to. 
+INDEED I THOUGHT I WAS RESTRICTED BECAUSE I AM USING A PRIVATE ACCOUNT, AFTER HAVING SO MANY ISSUES TO ACCESS THE LAB, FINALLY WHEN I DID, THE SAME ISSUES OF DIAGNOSIS WAS RAISED, WHICH INDICATED THAT ITS NOT ABOUT THE SUBSCRIPTION OR CREDENTIALS.
+<img width="1440" alt="Screenshot 2022-08-27 at 10 55 12" src="https://user-images.githubusercontent.com/47278559/187023127-cb07c0e0-7a51-45cf-b93e-dab810ce6cc6.png">
+ > 
