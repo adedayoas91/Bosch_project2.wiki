@@ -45,6 +45,13 @@ Notably, the green tick indicate the integration build successfully and all code
  > That been the case, I ran the URL of the webapp <https://flaskbri.azurewebsites.net>, Its surprisingly never working as shown with the error.
 <img width="1440" alt="Screenshot 2022-08-27 at 10 50 18" src="https://user-images.githubusercontent.com/47278559/187022974-80a35222-c868-4ab1-9941-ebbf988c9f70.png">
  > I had taken the initiative to diagnose it from the portal and hopefully solve the problems, however, I am not able to. 
-INDEED I THOUGHT I WAS RESTRICTED BECAUSE I AM USING A PRIVATE ACCOUNT, AFTER HAVING SO MANY ISSUES TO ACCESS THE LAB, FINALLY WHEN I DID, THE SAME ISSUES OF DIAGNOSIS WAS RAISED, WHICH INDICATED THAT ITS NOT ABOUT THE SUBSCRIPTION OR CREDENTIALS.
+INDEED I THOUGHT I WAS RESTRICTED BECAUSE I AM USING A PRIVATE ACCOUNT, AFTER HAVING SO MANY ISSUES TO ACCESS THE LAB, FINALLY WHEN I DID, THE SAME ISSUES OF DIAGNOSIS WAS RAISED, WHICH INDICATED THAT ITS NOT ABOUT THE SUBSCRIPTION OR CREDENTIALS. AND YES, ITS EXACTLY THE SAME PROBLEMS THAT THE DIAGNOSIS RETURNED EVEN AFTER SWITCHING TO THE UDACITY CREDENTIALS.
 <img width="1440" alt="Screenshot 2022-08-27 at 10 55 12" src="https://user-images.githubusercontent.com/47278559/187023127-cb07c0e0-7a51-45cf-b93e-dab810ce6cc6.png">
- > 
+ 
+ > Out of curiosity, I tried to make predictions and this is the error that was returned. Also I have changed the URL in the make_predict_azure_app.sh.  
+<img width="1440" alt="Screenshot 2022-08-27 at 11 32 25" src="https://user-images.githubusercontent.com/47278559/187024368-b6f3e078-94ea-499a-b192-e2c52b4a1a0f.png">
+
+
+- With this final step to completing this task, I will like to get clarifications on what I could have or that I am doing wrong that gave rise  to this error recurrently. 
+
+Best
