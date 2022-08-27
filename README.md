@@ -20,12 +20,12 @@ Steps to achieving task:
                                     <source ~/.<new name>/bin/activate>
 
 - Next install dependencies by running the Makefile with the command <make all>
-<img width="1440" alt="Screenshot 2022-08-26 at 22 43 07" src="https://user-images.githubusercontent.com/47278559/187021746-dd21166d-d21d-403b-b1e0-8088928b4a40.png">
+<img width="1440" alt="Screenshot 2022-08-27 at 16 22 59" src="https://user-images.githubusercontent.com/47278559/187035437-b533c639-e113-45dc-b6e3-568153dc9c8e.png">
 
 - Create a webapp using the command <az webapp up --name <webapp-name> --resource-group <resource-group-name> --runtime "PYTHON:<version>">
-   In my own case, I have used webapp-name == "flaskbri";
+   In my own case, I have used webapp-name == "bright-services";
                                resource-group-name == "Azuredevops";
-                               version == 3.7
+                               version == 3.9
    The result can be seen as shown below
 <img width="1440" alt="Screenshot 2022-08-27 at 02 09 00" src="https://user-images.githubusercontent.com/47278559/187021941-1fa901ec-c284-4e7f-ae9e-e59b0358e04d.png">
 
@@ -33,14 +33,13 @@ Steps to achieving task:
   We start by creating a new workflow in the Github repo. This can be done by clicking on Actions menu and then "Set up a workflow yourself"
     It is noteworthy that a starter code has been provided which includes the script to put in the workflow .yml file and named pythonapp.yml
     After successfully making the file commit the changes and then run the build session and the following result should be achieved. 
-Notably, the green tick indicate the integration build successfully and all codes are running fine. However, a slight change is required in the stater script for the pythonapp.yml to build successfully. This involve upgrading the python version in the script to any other version aside version == 3.5
+Notably, the green tick indicate the integration build successfully and all codes are running fine. However, a slight change is required in the stater script for the pythonapp.yml to build successfully. This involves upgrading the python version in the script to any other version aside version == 3.5
 <img width="1440" alt="Screenshot 2022-08-26 at 22 48 43" src="https://user-images.githubusercontent.com/47278559/187022274-54fa822c-2040-4698-9709-34d0507fcde1.png">
 
 - After creating the webapp.
-> I have had various issues getting it to work; after various complaints, unanswered questions and enormous debugging, I am hoping I can get a better response to my problems through the submission review. 
-> here is my current stand.
-  > I have created the webapp as shown above and have managed to start it from the portal below, indicating the app status is running. 
-<img width="1440" alt="Screenshot 2022-08-27 at 10 47 52" src="https://user-images.githubusercontent.com/47278559/187022892-12dc166e-77a7-4df9-94b6-17ae5970a49a.png">
+  > I have created the webapp with the above specifications and checked the URL to see if its running. Below showed the expected result
+ 
+
 
  > That been the case, I ran the URL of the webapp <https://flaskbri.azurewebsites.net>, Its surprisingly never working as shown with the error.
 <img width="1440" alt="Screenshot 2022-08-27 at 10 50 18" src="https://user-images.githubusercontent.com/47278559/187022974-80a35222-c868-4ab1-9941-ebbf988c9f70.png">
