@@ -16,17 +16,24 @@ Steps to achieving task:
 <img width="1440" alt="Screenshot 2022-08-26 at 22 26 46" src="https://user-images.githubusercontent.com/47278559/187019584-aa92552f-0a16-4b5a-b6d6-5fa17804208a.png">
 
 - After successfully cloning the repo, create a new virtual environment
-  To create a new virtualenv; run <python3 -m venv ~/.<new name>>
+  To create a new virtualenv; run <python3 -m venv ~/.<new name>> > 
                                     <source ~/.<new name>/bin/activate>
 
 - Next install dependencies by running the Makefile with the command <make all>
 <img width="1440" alt="Screenshot 2022-08-26 at 22 43 07" src="https://user-images.githubusercontent.com/47278559/187021746-dd21166d-d21d-403b-b1e0-8088928b4a40.png">
 
 - Create a webapp using the command <az webapp up --name <webapp-name> --resource-group <resource-group-name> --runtime "PYTHON:<version>">
-   In my own case, I have used webapp-name == "Briget"
-                               resource-group-name == "Azuredevops"
+   In my own case, I have used webapp-name == "Briget";
+                               resource-group-name == "Azuredevops";
                                version == 3.7
    The result can be seen as shown below
 <img width="1440" alt="Screenshot 2022-08-27 at 02 09 00" src="https://user-images.githubusercontent.com/47278559/187021941-1fa901ec-c284-4e7f-ae9e-e59b0358e04d.png">
+
+- Configuring the Github Actions
+  We start by creating a new workflow in the Github repo. This can be done by clicking on Actions menu and then "Set up a workflow yourself"
+    It is noteworthy that a starter code has been provided which includes the script to put in the workflow .yml file and named pythonapp.yml
+    After successfully making the file commit the changes and then run the build session and the following result should be achieved. 
+Notably, the green tick indicate the integration build successfully and all codes are running fine. However, a slight change is required in the stater script for the pythonapp.yml to build successfully. This involve upgrading the python version in the script to any other version aside version == 3.5
+<img width="1440" alt="Screenshot 2022-08-26 at 22 48 43" src="https://user-images.githubusercontent.com/47278559/187022274-54fa822c-2040-4698-9709-34d0507fcde1.png">
 
 
