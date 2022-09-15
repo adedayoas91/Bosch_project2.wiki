@@ -1,11 +1,14 @@
 ## Bosch_project2 documentation
 
+[![Python application test with Github Actions](https://github.com/adedayoas91/Bosch_project2/actions/workflows/pythonapp.yml/badge.svg)](https://github.com/adedayoas91/Bosch_project2/actions/workflows/pythonapp.yml)
+
+Project architecture is detailed as follows
+<img width="894" alt="Screenshot 2022-09-10 at 18 28 44" src="https://user-images.githubusercontent.com/47278559/189492758-a77b511c-6ea9-489d-a508-30a38f94c7d9.png">
+
 Project Objectives
     - Use Trello to map out processes
     - Spreadsheets for project planning
     - CI/CD
-Project architecture is detailed as follows
-<img width="894" alt="Screenshot 2022-09-10 at 18 28 44" src="https://user-images.githubusercontent.com/47278559/189492758-a77b511c-6ea9-489d-a508-30a38f94c7d9.png">
 
 Steps to achieving task:
 - Creating and pairing SSh keys with the Github repo and account
@@ -25,9 +28,9 @@ Steps to achieving task:
 <img width="1440" alt="Screenshot 2022-08-27 at 16 22 59" src="https://user-images.githubusercontent.com/47278559/187035437-b533c639-e113-45dc-b6e3-568153dc9c8e.png">
 
 - Create a webapp using the command <az webapp up --name <webapp-name> --resource-group <resource-group-name> --runtime "PYTHON:<version>">
-   In my own case, I have used webapp-name == "bright-services";
+   In my own case, I have used webapp-name == "bright-services"; "this is to bechecked"
                                resource-group-name == "Azuredevops";
-                               version == 3.9
+                               version == 3.9  #i have used a python 3.9 not 3.7
    The result can be seen as shown below
 <img width="1440" alt="Screenshot 2022-08-27 at 02 09 00" src="https://user-images.githubusercontent.com/47278559/187021941-1fa901ec-c284-4e7f-ae9e-e59b0358e04d.png">
 
@@ -44,6 +47,10 @@ Steps to achieving task:
 
  > Then proceed to make prediction by running <./make_predict_azure_app.sh> and the prediction based on the model used can be shown in the following image
 <img width="1440" alt="Screenshot 2022-08-27 at 16 40 00" src="https://user-images.githubusercontent.com/47278559/187035959-5bda29b4-dfe3-4cdc-9be8-1eded3543c6c.png">
+
+> Results from the locust test carried out can be seen in the attached screenshot. 
+<img width="1440" alt="Screenshot 2022-09-15 at 20 26 51" src="https://user-images.githubusercontent.com/47278559/190486470-5d0b5b3d-e578-46ae-a3e8-bb249c79cb90.png">
+
 
 ```2022-08-27T15:06:42  Welcome, you are now connected to log-streaming service.
 
@@ -128,4 +135,4 @@ A screenshot of the results of the testing is attached below
 - That ended the process of the task and documentation process, including the Trello board and Spreadsheet, and the README was updated.
    - Click [here](https://trello.com/b/VNWPOlIf/to-do) to view the workflow Trello
    - Click [here](https://docs.google.com/spreadsheets/d/1FjNlNgm0SfMknYug1v7eJzQ2GBJOGoPPpXxUvH1ZeoQ/edit?usp=sharing) to see the workflow spreadsheet
-   - Click here to access the video demo required.
+   - Click [here](https://youtu.be/xvctqRk8luo) to access the video demo required.
