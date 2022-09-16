@@ -117,6 +117,7 @@ Starting Live Log Stream ---
 -  A snapshot of the log footage as shown in the CLI is shown below
 <img width="1440" alt="Screenshot 2022-08-27 at 17 07 32" src="https://user-images.githubusercontent.com/47278559/187036066-acd5f892-f08a-4af1-bccb-b0230cf62dc7.png">
 
+
 - After committing all changes to Github, I ran the Github actions build, and all build was successful
 <img width="1440" alt="Screenshot 2022-08-28 at 15 50 15" src="https://user-images.githubusercontent.com/47278559/187078650-f0fc2a0c-a8bf-4911-8879-d7f10df050f9.png">
 
@@ -133,6 +134,6 @@ A screenshot of the results of the testing is attached below
 ![Screenshot (203)](https://user-images.githubusercontent.com/47278559/187691020-1b1324d3-1ecb-4ba3-b780-2a068f58310c.png)
 
 - That ended the process of the task and documentation process, including the Trello board and Spreadsheet, and the README was updated.
-   - Click [here](https://trello.com/b/VNWPOlIf/to-do) to view the workflow Trello
+   - Click [here](https://trello.com/b/VNWPOlIf/to-do](https://trello.com/invite/b/VNWPOlIf/2a11423c61ed3b817fd5173e2171c765/boschproject2) to view the workflow Trello
    - Click [here](https://docs.google.com/spreadsheets/d/1FjNlNgm0SfMknYug1v7eJzQ2GBJOGoPPpXxUvH1ZeoQ/edit?usp=sharing) to see the workflow spreadsheet
    - Click [here](https://youtu.be/xvctqRk8luo) to access the video demo required.
